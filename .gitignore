@@ -1,0 +1,34 @@
+cd path/to/your/django/project
+```
+
+**Step 2 — Remove the other 2 apps from `settings.py`**
+
+Open `settings.py` and in `INSTALLED_APPS`, delete the other two app names. Keep only `reg_project` (and the default Django apps like `django.contrib.admin` etc.)
+
+**Step 3 — Create a `.gitignore` file** in your project root
+
+Create a file named `.gitignore` and paste this:
+```
+# Django
+*.pyc
+__pycache__/
+db.sqlite3
+*.sqlite3
+*.log
+
+# Environment
+.env
+venv/
+env/
+*.env
+
+# IDE
+.vscode/
+.idea/
+
+# Migrations (optional — keep if you want DB structure preserved)
+# */migrations/
+
+# OS
+.DS_Store
+Thumbs.db
